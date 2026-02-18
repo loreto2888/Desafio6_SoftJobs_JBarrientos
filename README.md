@@ -39,3 +39,7 @@ SELECT * FROM usuarios;
 - Las contraseñas se almacenan hasheadas con bcryptjs.
 - Los tokens incluyen el `email` en su payload y expiran en 1 hora.
 - Se registran las consultas SQL y las peticiones HTTP en la terminal.
+
+## Autor
+- Autor Johanna Barrientos- Desafío Latam 2026.
+
